@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurèle — Seasonal fine dining in the heart of the city. Experience refined tasting menus, curated wine pairings, and intimate hospitality crafted by Chef Laurent Demaire.">
+  <meta name="theme-color" content="#1a1714">
+  <title>Aurèle — Seasonal Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.1.0/remixicon.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">Aurèle</div>
+      <div class="loader__bar"><div class="loader__progress"></div></div>
+      <div class="loader__tagline">Seasonal Fine Dining</div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+  <!-- Today's Highlight Strip -->
+  <div class="highlight-strip" id="highlightStrip">
+    <div class="highlight-strip__inner">
+      <span class="highlight-strip__icon"><i class="ri-sparkling-line"></i></span>
+      <span class="highlight-strip__text">Tonight's Highlight — <strong>Wild Mushroom & Aged Comté Velouté</strong> with Black Truffle Shavings</span>
+      <a href="#menu" class="highlight-strip__link">View Menu <i class="ri-arrow-right-line"></i></a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo">
+        <span class="navbar__logo-text">Aurèle</span>
+      </a>
+      <nav class="navbar__nav" id="navMenu">
+        <ul class="navbar__list">
+          <li class="navbar__item"><a href="#hero" class="navbar__link active" data-nav>Home</a></li>
+          <li class="navbar__item"><a href="#menu" class="navbar__link" data-nav>Menu</a></li>
+          <li class="navbar__item"><a href="#experience" class="navbar__link" data-nav>Experience</a></li>
+          <li class="navbar__item"><a href="#gallery" class="navbar__link" data-nav>Gallery</a></li>
+          <li class="navbar__item"><a href="#about" class="navbar__link" data-nav>About</a></li>
+          <li class="navbar__item"><a href="#contact" class="navbar__link" data-nav>Contact</a></li>
+          <li class="navbar__item"><a href="#takeaway" class="navbar__link" data-nav>Takeaway</a></li>
+        </ul>
+        <div class="navbar__mobile-footer">
+          <p class="navbar__mobile-hours">Tue — Sat · 6:00 PM — 11:00 PM</p>
+          <a href="tel:+12125558742" class="navbar__mobile-phone"><i class="ri-phone-line"></i> +1 (212) 555-8742</a>
+        </div>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#reservations" class="btn btn--primary btn--nav">Reserve a Table</a>
+        <button class="navbar__hamburger" id="navToggle" aria-label="Toggle navigation">
+          <span class="navbar__hamburger-line"></span>
+          <span class="navbar__hamburger-line"></span>
+          <span class="navbar__hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2070" alt="Fine dining table setting with ambient lighting" class="hero__bg-img">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="hero__badge-line"></span>
+        <span class="hero__badge-text">Chef's Tasting Experience · Est. 2017</span>
+        <span class="hero__badge-line"></span>
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__title-line reveal-text" data-delay="0">Where Every</span>
+        <span class="hero__title-line reveal-text" data-delay="1">Season Tells</span>
+        <span class="hero__title-line hero__title-line--italic reveal-text" data-delay="2">a Story</span>
+      </h1>
+      <p class="hero__subtitle reveal">Refined seasonal cuisine rooted in precision, sourced with intention, and served with quiet confidence — in the heart of Manhattan's West Village.</p>
+      <div class="hero__ctas reveal">
+        <a href="#reservations" class="btn btn--primary btn--lg">Reserve a Table</a>
+        <a href="#menu" class="btn btn--outline btn--lg">Explore the Menu</a>
+      </div>
+    </div>
+    <div class="hero__scroll-cue">
+      <span class="hero__scroll-text">Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- Brand Statement Section -->
+  <section class="brand-statement" id="intro">
+    <div class="container">
+      <div class="brand-statement__inner reveal">
+        <span class="eyebrow">Our Philosophy</span>
+        <h2 class="brand-statement__heading">Cooking is an act of restraint as much as expression. We let exceptional ingredients arrive at the table with clarity — nothing more, nothing less.</h2>
+        <div class="brand-statement__divider"><span class="gold-line"></span></div>
+        <p class="brand-statement__attribution">— Laurent Demaire, Executive Chef</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining Experience Highlights -->
+  <section class="experiences" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">The Aurèle Experience</span>
+        <h2 class="section-title">Signature Dining Moments</h2>
+        <p class="section-subtitle">Three ways to experience our kitchen — each crafted around seasonality, precision, and genuine hospitality.</p>
+      </div>
+      <div class="experiences__grid">
+        <div class="experience-card reveal">
+          <div class="experience-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974" alt="Elegant tasting menu plating" class="experience-card__img">
+            <div class="experience-card__overlay"></div>
+          </div>
+          <div class="experience-card__body">
+            <span class="experience-card__label">7 Courses</span>
+            <h3 class="experience-card__title">Seasonal Tasting Menu</h3>
+            <p class="experience-card__text">A curated journey through the season's finest — seven courses that chart the landscape from local farms to the open sea.</p>
+            <span class="experience-card__price">$185 per guest</span>
+          </div>
+        </div>
+        <div class="experience-card reveal">
+          <div class="experience-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb51f3a?q=80&w=2070" alt="Chef preparing a dish at kitchen counter" class="experience-card__img">
+            <div class="experience-card__overlay"></div>
+          </div>
+          <div class="experience-card__body">
+            <span class="experience-card__label">10 Courses</span>
+            <h3 class="experience-card__title">Chef's Counter</h3>
+            <p class="experience-card__text">Six seats facing the pass. An intimate dialogue between kitchen and guest, narrated course by course by Chef Demaire himself.</p>
+            <span class="experience-card__price">$285 per guest</span>
+          </div>
+        </div>
+        <div class="experience-card reveal">
+          <div class="experience-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070" alt="Private dining room with candles" class="experience-card__img">
+            <div class="experience-card__overlay"></div>
+          </div>
+          <div class="experience-card__body">
+            <span class="experience-card__label">Up to 14 Guests</span>
+            <h3 class="experience-card__title">Private Dining</h3>
+            <p class="experience-card__text">The Cellar Room — a quiet sanctuary for celebrations, gatherings, and business occasions that deserve an exceptional setting.</p>
+            <span class="experience-card__price">Inquire for pricing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Menu Preview -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Current Season</span>
+        <h2 class="section-title">The Menu</h2>
+        <p class="section-subtitle">A living document — evolving weekly with the harvest. Below is a selection from our current tasting program.</p>
+      </div>
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-tab="starters">Starters</button>
+        <button class="menu-tab" data-tab="mains">Mains</button>
+        <button class="menu-tab" data-tab="desserts">Desserts</button>
+        <button class="menu-tab" data-tab="cocktails">Signature Cocktails</button>
+      </div>
+      <div class="menu-content">
+        <div class="menu-panel active" id="tab-starters">
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Hamachi Crudo</h4>
+              <p class="menu-item__desc">Yuzu kosho, pickled shallot, shiso, toasted sesame oil, crisp rice</p>
+            </div>
+            <span class="menu-item__price">$26</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Roasted Beet Tartare</h4>
+              <p class="menu-item__desc">Smoked crème fraîche, capers, chive oil, rye crisp, micro herbs</p>
+            </div>
+            <span class="menu-item__price">$22</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Seared Diver Scallops</h4>
+              <p class="menu-item__desc">Cauliflower purée, brown butter, golden raisin, almonds, curry leaf</p>
+            </div>
+            <span class="menu-item__price">$32</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Wild Mushroom Velouté</h4>
+              <p class="menu-item__desc">Aged Comté, black truffle shavings, chervil, warm brioche</p>
+            </div>
+            <span class="menu-item__price">$28</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Burrata & Stone Fruit</h4>
+              <p class="menu-item__desc">Grilled peach, prosciutto di Parma, aged balsamic, basil, pistachio</p>
+            </div>
+            <span class="menu-item__price">$24</span>
+          </div>
+        </div>
+        <div class="menu-panel" id="tab-mains">
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Slow-Braised Short Rib</h4>
+              <p class="menu-item__desc">Truffle potato pavé, roasted root vegetables, red wine jus, bone marrow gremolata</p>
+            </div>
+            <span class="menu-item__price">$52</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Pan-Roasted Halibut</h4>
+              <p class="menu-item__desc">Saffron beurre blanc, fennel confit, Castelvetrano olive, preserved lemon</p>
+            </div>
+            <span class="menu-item__price">$48</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Duck Breast à l'Orange</h4>
+              <p class="menu-item__desc">Blood orange gastrique, charred endive, roasted turnip, duck fat croutons</p>
+            </div>
+            <span class="menu-item__price">$46</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Dry-Aged Ribeye</h4>
+              <p class="menu-item__desc">45-day aged, bone-in, peppercorn crust, béarnaise, hand-cut frites</p>
+            </div>
+            <span class="menu-item__price">$68</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Charred Hispi Cabbage</h4>
+              <p class="menu-item__desc">Miso butter, toasted hazelnuts, smoked chili oil, pickled shimeji</p>
+            </div>
+            <span class="menu-item__price">$34</span>
+          </div>
+        </div>
+        <div class="menu-panel" id="tab-desserts">
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Vanilla Bean Crème Diplomate</h4>
+              <p class="menu-item__desc">Tahitian vanilla, crisp phyllo, macerated berries, elderflower sorbet</p>
+            </div>
+            <span class="menu-item__price">$19</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Smoked Pear Tart</h4>
+              <p class="menu-item__desc">Frangipane, salted caramel, walnut praline, crème Chantilly</p>
+            </div>
+            <span class="menu-item__price">$18</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Dark Chocolate Fondant</h4>
+              <p class="menu-item__desc">Valrhona 72%, espresso cream, cocoa nib tuile, sea salt flakes</p>
+            </div>
+            <span class="menu-item__price">$21</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Seasonal Cheese Selection</h4>
+              <p class="menu-item__desc">Three artisan cheeses, honeycomb, fig compote, toasted sourdough</p>
+            </div>
+            <span class="menu-item__price">$24</span>
+          </div>
+        </div>
+        <div class="menu-panel" id="tab-cocktails">
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">The Aurèle Negroni</h4>
+              <p class="menu-item__desc">Barrel-aged gin, Campari, sweet vermouth, orange zest, served on a clear ice sphere</p>
+            </div>
+            <span class="menu-item__price">$22</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Smoked Rosemary Sour</h4>
+              <p class="menu-item__desc">Bourbon, lemon, rosemary-honey syrup, egg white, Angostura, torched rosemary</p>
+            </div>
+            <span class="menu-item__price">$20</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Jardin de Minuit</h4>
+              <p class="menu-item__desc">Hendrick's gin, St-Germain, cucumber, lime, tonic, edible flowers</p>
+            </div>
+            <span class="menu-item__price">$21</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Espresso Martini Classique</h4>
+              <p class="menu-item__desc">Vodka, fresh espresso, coffee liqueur, vanilla, three coffee beans</p>
+            </div>
+            <span class="menu-item__price">$20</span>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item__info">
+              <h4 class="menu-item__name">Zero-Proof: Garden Spritz</h4>
+              <p class="menu-item__desc">Seedlip Grove, elderflower tonic, grapefruit, basil, sparkling</p>
+            </div>
+            <span class="menu-item__price">$14</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wine Pairing Preview -->
+  <section class="wine-section">
+    <div class="container">
+      <div class="wine-section__inner reveal">
+        <div class="wine-section__content">
+          <span class="eyebrow">From the Cellar</span>
+          <h2 class="section-title">Wine Pairings</h2>
+          <p class="wine-section__text">Our sommelier curates pairings that elevate each course — from biodynamic Burgundy to coastal Sicilian whites. Optional pairing flights are available with every tasting menu.</p>
+          <div class="wine-row">
+            <div class="wine-row__item">
+              <span class="wine-row__label">5-Course Pairing</span>
+              <span class="wine-row__price">$95</span>
+            </div>
+            <div class="wine-row__item">
+              <span class="wine-row__label">7-Course Pairing</span>
+              <span class="wine-row__price">$135</span>
+            </div>
+            <div class="wine-row__item">
+              <span class="wine-row__label">Prestige Selection</span>
+              <span class="wine-row__price">$210</span>
+            </div>
+          </div>
+        </div>
+        <div class="wine-section__img-wrap">
+          <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=2070" alt="Sommelier pouring red wine in candlelit setting" class="wine-section__img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chef's Tasting Timeline -->
+  <section class="tasting-timeline">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">The Journey</span>
+        <h2 class="section-title">Chef's Tasting Sequence</h2>
+        <p class="section-subtitle">A glimpse into the arc of our signature ten-course experience — each moment designed to build upon the last.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__marker">
+            <span class="timeline__number">01</span>
+          </div>
+          <div class="timeline__content">
+            <h4 class="timeline__title">Amuse-Bouche</h4>
+            <p class="timeline__text">A single bite to awaken the palate — seasonal, unexpected, and always from the garden.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__marker">
+            <span class="timeline__number">02</span>
+          </div>
+          <div class="timeline__content">
+            <h4 class="timeline__title">The Sea</h4>
+            <p class="timeline__text">Pristine coastal catch, treated with minimal intervention and maximum respect.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__marker">
+            <span class="timeline__number">03</span>
+          </div>
+          <div class="timeline__content">
+            <h4 class="timeline__title">The Garden</h4>
+            <p class="timeline__text">Vegetables at the center — roasted, fermented, or raw, celebrating the season's peak.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__marker">
+            <span class="timeline__number">04</span>
+          </div>
+          <div class="timeline__content">
+            <h4 class="timeline__title">Intermezzo</h4>
+            <p class="timeline__text">A palate cleanser — something bright, clean, and quietly remarkable.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__marker">
+            <span class="timeline__number">05</span>
+          </div>
+          <div class="timeline__content">
+            <h4 class="timeline__title">The Land</h4>
+            <p class="timeline__text">Heritage breed proteins, slow-cooked with technique, served with bold accompaniments.</p>
+          </div>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__marker">
+            <span class="timeline__number">06</span>
+          </div>
+          <div class="timeline__content">
+            <h4 class="timeline__title">Pre-Dessert & Dessert</h4>
+            <p class="timeline__text">The final act — sweetness balanced with acidity, texture, and memory.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chef / Philosophy Section -->
+  <section class="chef-section" id="about">
+    <div class="container">
+      <div class="chef-section__inner">
+        <div class="chef-section__img-col reveal">
+          <div class="chef-section__img-wrap">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1954" alt="Chef Laurent Demaire in kitchen" class="chef-section__img">
+          </div>
+        </div>
+        <div class="chef-section__content-col reveal">
+          <span class="eyebrow">The Kitchen</span>
+          <h2 class="section-title">Chef Laurent Demaire</h2>
+          <div class="chef-section__quote">
+            <blockquote>"I don't cook to impress. I cook to remember — a place, a season, a feeling. The plate is just the medium."</blockquote>
+          </div>
+          <p class="chef-section__bio">Born in Lyon and trained across kitchens in Paris, Copenhagen, and Tokyo, Laurent brings over two decades of experience to Aurèle. His approach is deliberately unhurried — sourcing directly from regional farmers, aging proteins with care, and building flavour through patience rather than complication.</p>
+          <p class="chef-section__bio">At Aurèle, the menu is never static. It follows the calendar, the harvest, and the honest constraint of what's genuinely at its best. No shortcuts. No spectacle for its own sake.</p>
+          <div class="chef-section__signature">
+            <span class="chef-section__sig-name">Laurent Demaire</span>
+            <span class="chef-section__sig-title">Executive Chef & Founder</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Visual Journal</span>
+        <h2 class="section-title">Inside Aurèle</h2>
+        <p class="section-subtitle">Moments captured across seasons — from the kitchen to the table.</p>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--tall reveal" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070" alt="Beautifully plated fine dining dish with microgreens" class="gallery__img">
+          <div class="gallery__item-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="gallery__item reveal" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?q=80&w=1935" alt="Restaurant interior with warm ambient lighting" class="gallery__img">
+          <div class="gallery__item-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="gallery__item reveal" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2069" alt="Grilled meat dish with garnish" class="gallery__img">
+          <div class="gallery__item-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="gallery__item gallery__item--wide reveal" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=1974" alt="Wine glasses on elegant table" class="gallery__img">
+          <div class="gallery__item-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="gallery__item reveal" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1974" alt="Chef at work in professional kitchen" class="gallery__img">
+          <div class="gallery__item-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="gallery__item gallery__item--tall reveal" data-lightbox>
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=1925" alt="Artisan dessert with chocolate and berries" class="gallery__img">
+          <div class="gallery__item-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Close lightbox"><i class="ri-close-line"></i></button>
+      <img src="" alt="Gallery preview" class="lightbox__img" id="lightboxImg">
+    </div>
+  </section>
+
+  <!-- Reservation CTA Band -->
+  <section class="reservation-cta" id="reservations">
+    <div class="reservation-cta__bg">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974" alt="Candlelit dining ambiance" class="reservation-cta__bg-img">
+      <div class="reservation-cta__overlay"></div>
+    </div>
+    <div class="container">
+      <div class="reservation-cta__inner reveal">
+        <span class="eyebrow eyebrow--light">Your Table Awaits</span>
+        <h2 class="reservation-cta__heading">An Evening Worth Remembering</h2>
+        <p class="reservation-cta__text">Whether it's a quiet dinner for two or a milestone celebration, we'd be honoured to welcome you. Reservations are recommended — especially for Friday and Saturday evenings.</p>
+        <div class="reservation-cta__actions">
+          <a href="#reservations" class="btn btn--primary btn--lg">Reserve Online</a>
+          <a href="tel:+12125558742" class="btn btn--outline btn--lg"><i class="ri-phone-line"></i> Call Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Guest Impressions</span>
+        <h2 class="section-title">Words from Our Table</h2>
+      </div>
+      <div class="testimonials__slider" id="testimonialSlider">
+        <div class="testimonials__track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-card__text">"We celebrated our anniversary here and every course felt considered — not performative, just genuinely thoughtful. The short rib was extraordinary, and the sommelier's pairing choices were impeccable."</p>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Catherine & David R.</span>
+              <span class="testimonial-card__date">November 2025</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-card__text">"The chef's counter experience is unlike anything else in the city. You feel the precision and the calm. Each plate arrives with a story that feels unrehearsed and genuine. This is not theatre — it's craft."</p>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">James M.</span>
+              <span class="testimonial-card__date">January 2026</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-card__text">"A restaurant that takes itself seriously without ever making you feel like you should. The space is warm, the food is exceptional, and the team clearly loves what they do. We've returned three times already."</p>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Elena V.</span>
+              <span class="testimonial-card__date">February 2026</span>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+            </div>
+            <p class="testimonial-card__text">"Hosted a private dinner in the cellar room for twelve guests. The coordination was flawless. Every detail — from the menu consultation to the final petit four — felt genuinely bespoke."</p>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Robert H.</span>
+              <span class="testimonial-card__date">March 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__controls">
+          <button class="testimonials__btn" id="testimonialPrev" aria-label="Previous testimonial"><i class="ri-arrow-left-s-line"></i></button>
+          <div class="testimonials__dots" id="testimonialDots"></div>
+          <button class="testimonials__btn" id="testimonialNext" aria-label="Next testimonial"><i class="ri-arrow-right-s-line"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dress Code / Private Dining Info -->
+  <section class="info-strip">
+    <div class="container">
+      <div class="info-strip__grid reveal">
+        <div class="info-strip__item">
+          <i class="ri-shirt-line info-strip__icon"></i>
+          <h4 class="info-strip__title">Dress Code</h4>
+          <p class="info-strip__text">Smart casual. We ask that guests dress in a manner that reflects the spirit of the evening — relaxed but refined.</p>
+        </div>
+        <div class="info-strip__item">
+          <i class="ri-vip-crown-line info-strip__icon"></i>
+          <h4 class="info-strip__title">Private Events</h4>
+          <p class="info-strip__text">Our Cellar Room accommodates up to 14 guests for seated dinners, with fully bespoke menus and dedicated service.</p>
+        </div>
+        <div class="info-strip__item">
+          <i class="ri-gift-line info-strip__icon"></i>
+          <h4 class="info-strip__title">Gift Experiences</h4>
+          <p class="info-strip__text">Dining vouchers and tasting experiences available for purchase — a meaningful gift for any occasion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opening Hours + Contact -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Find Us</span>
+        <h2 class="section-title">Visit Aurèle</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__card reveal">
+          <i class="ri-map-pin-2-line contact__card-icon"></i>
+          <h4 class="contact__card-title">Location</h4>
+          <p class="contact__card-text">74 Bedford Street<br>West Village, New York<br>NY 10014</p>
+        </div>
+        <div class="contact__card reveal">
+          <i class="ri-time-line contact__card-icon"></i>
+          <h4 class="contact__card-title">Hours</h4>
+          <p class="contact__card-text">
+            Tuesday — Thursday: 6:00 PM — 10:00 PM<br>
+            Friday — Saturday: 5:30 PM — 11:00 PM<br>
+            Sunday — Monday: Closed
+          </p>
+        </div>
+        <div class="contact__card reveal">
+          <i class="ri-phone-line contact__card-icon"></i>
+          <h4 class="contact__card-title">Reservations</h4>
+          <p class="contact__card-text">
+            <a href="tel:+12125558742">+1 (212) 555-8742</a><br>
+            <a href="mailto:reservations@aurele.com">reservations@aurele.com</a>
+          </p>
+        </div>
+        <div class="contact__card reveal">
+          <i class="ri-instagram-line contact__card-icon"></i>
+          <h4 class="contact__card-title">Follow Along</h4>
+          <p class="contact__card-text">
+            <a href="#">@aurele.nyc</a><br>
+            Behind the scenes, seasonal previews,<br>and moments from the kitchen.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter / Special Dining Updates -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter__inner reveal">
+        <div class="newsletter__content">
+          <span class="eyebrow">Stay Connected</span>
+          <h2 class="newsletter__heading">Seasonal Updates & Private Invitations</h2>
+          <p class="newsletter__text">Be the first to hear about new tasting menus, wine dinners, chef's table openings, and private events. We send only what matters — no more than twice per month.</p>
+        </div>
+        <form class="newsletter__form" id="newsletterForm">
+          <div class="newsletter__field-group">
+            <input type="text" class="newsletter__input" placeholder="First Name" required aria-label="First name">
+            <input type="email" class="newsletter__input" placeholder="Email Address" required aria-label="Email address">
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg newsletter__btn">Join the List</button>
+          <p class="newsletter__disclaimer">By subscribing, you agree to receive occasional emails from Aurèle. Unsubscribe anytime.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__logo">Aurèle</span>
+          <p class="footer__brand-text">Seasonal fine dining in New York's West Village. Rooted in precision, driven by the harvest.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Facebook"><i class="ri-facebook-line"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Pinterest"><i class="ri-pinterest-line"></i></a>
+          </div>
+        </div>
+        <div class="footer__nav-col">
+          <h5 class="footer__nav-title">Navigate</h5>
+          <ul class="footer__nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#experience">Experiences</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h5 class="footer__nav-title">Information</h5>
+          <ul class="footer__nav-list">
+            <li><a href="#">Private Dining</a></li>
+            <li><a href="#">Gift Vouchers</a></li>
+            <li><a href="#">Press & Media</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h5 class="footer__nav-title">Contact</h5>
+          <ul class="footer__nav-list">
+            <li>74 Bedford Street</li>
+            <li>West Village, NY 10014</li>
+            <li><a href="tel:+12125558742">+1 (212) 555-8742</a></li>
+            <li><a href="mailto:hello@aurele.com">hello@aurele.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Aurèle. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+          <a href="#">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Takeaway Section -->
+  <section class="takeaway" id="takeaway">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Order &amp; Collect</span>
+        <h2 class="section-title">Takeaway Menu</h2>
+        <p class="section-subtitle">Aurèle's kitchen, at home. Order online and collect from our Bedford Street entrance. Add 4 or more items and receive <strong class="discount-badge-inline">10% off</strong> your order.</p>
+      </div>
+
+      <div class="takeaway__layout">
+
+        <!-- Item Grid -->
+        <div class="takeaway__items">
+          <div class="takeaway__category-label reveal">Starters &amp; Light</div>
+          <div class="takeaway__grid">
+
+            <div class="to-card reveal" data-id="1" data-name="Hamachi Crudo" data-price="18" data-cat="Starters">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1615361200141-f45040f367be?q=80&w=800" alt="Hamachi Crudo" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Hamachi Crudo</h4>
+                  <p class="to-card__desc">Yuzu kosho, pickled shallot, shiso, crisp rice</p>
+                  <span class="to-card__price">$18</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Hamachi Crudo to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="to-card reveal" data-id="2" data-name="Wild Mushroom Velouté" data-price="16" data-cat="Starters">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=800" alt="Wild Mushroom Velouté" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Wild Mushroom Velouté</h4>
+                  <p class="to-card__desc">Aged Comté, black truffle oil, warm brioche</p>
+                  <span class="to-card__price">$16</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Wild Mushroom Velouté to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="to-card reveal" data-id="3" data-name="Burrata &amp; Stone Fruit" data-price="17" data-cat="Starters">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=800" alt="Burrata and Stone Fruit" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Burrata &amp; Stone Fruit</h4>
+                  <p class="to-card__desc">Grilled peach, prosciutto, aged balsamic, pistachio</p>
+                  <span class="to-card__price">$17</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Burrata to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="takeaway__category-label reveal">Mains</div>
+          <div class="takeaway__grid">
+
+            <div class="to-card reveal" data-id="4" data-name="Slow-Braised Short Rib" data-price="38" data-cat="Mains">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800" alt="Slow-Braised Short Rib" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Slow-Braised Short Rib</h4>
+                  <p class="to-card__desc">Truffle potato pavé, red wine jus, bone marrow</p>
+                  <span class="to-card__price">$38</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Short Rib to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="to-card reveal" data-id="5" data-name="Pan-Roasted Halibut" data-price="34" data-cat="Mains">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=800" alt="Pan-Roasted Halibut" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Pan-Roasted Halibut</h4>
+                  <p class="to-card__desc">Saffron beurre blanc, fennel confit, preserved lemon</p>
+                  <span class="to-card__price">$34</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Halibut to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="to-card reveal" data-id="6" data-name="Charred Hispi Cabbage" data-price="22" data-cat="Mains">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?q=80&w=800" alt="Charred Hispi Cabbage" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Charred Hispi Cabbage</h4>
+                  <p class="to-card__desc">Miso butter, toasted hazelnuts, smoked chili oil</p>
+                  <span class="to-card__price">$22</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Hispi Cabbage to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="takeaway__category-label reveal">Desserts</div>
+          <div class="takeaway__grid">
+
+            <div class="to-card reveal" data-id="7" data-name="Smoked Pear Tart" data-price="14" data-cat="Desserts">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?q=80&w=800" alt="Smoked Pear Tart" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Smoked Pear Tart</h4>
+                  <p class="to-card__desc">Frangipane, salted caramel, walnut praline</p>
+                  <span class="to-card__price">$14</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Pear Tart to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="to-card reveal" data-id="8" data-name="Dark Chocolate Fondant" data-price="15" data-cat="Desserts">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=800" alt="Dark Chocolate Fondant" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Dark Chocolate Fondant</h4>
+                  <p class="to-card__desc">Valrhona 72%, espresso cream, cocoa nib tuile</p>
+                  <span class="to-card__price">$15</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Fondant to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="to-card reveal" data-id="9" data-name="Vanilla Crème Diplomate" data-price="13" data-cat="Desserts">
+              <div class="to-card__img-wrap">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=800" alt="Vanilla Crème Diplomate" class="to-card__img">
+              </div>
+              <div class="to-card__body">
+                <div class="to-card__info">
+                  <h4 class="to-card__name">Vanilla Crème Diplomate</h4>
+                  <p class="to-card__desc">Tahitian vanilla, macerated berries, elderflower sorbet</p>
+                  <span class="to-card__price">$13</span>
+                </div>
+                <button class="to-card__add" aria-label="Add Crème Diplomate to basket">
+                  <i class="ri-add-line"></i>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Customer Info Form -->
+        <div class="takeaway__form-col">
+          <div class="takeaway__form-card reveal">
+            <h3 class="takeaway__form-title">Your Details</h3>
+            <p class="takeaway__form-sub">We'll prepare your order for collection. Please allow 30–40 minutes.</p>
+            <form class="takeaway__form" id="takeawayForm" novalidate>
+              <div class="tform__group">
+                <label class="tform__label" for="toName">Full Name</label>
+                <input type="text" id="toName" class="tform__input" placeholder="e.g. James Mitchell" required>
+              </div>
+              <div class="tform__group">
+                <label class="tform__label" for="toPhone">Phone Number</label>
+                <input type="tel" id="toPhone" class="tform__input" placeholder="+1 (212) 000-0000" required>
+              </div>
+              <div class="tform__group">
+                <label class="tform__label" for="toEmail">Email Address</label>
+                <input type="email" id="toEmail" class="tform__input" placeholder="you@example.com" required>
+              </div>
+              <div class="tform__group">
+                <label class="tform__label" for="toPickup">Preferred Pickup Time</label>
+                <input type="time" id="toPickup" class="tform__input tform__input--time" min="17:30" max="22:30" required>
+              </div>
+              <div class="tform__group">
+                <label class="tform__label" for="toNotes">Special Instructions <span class="tform__optional">(optional)</span></label>
+                <textarea id="toNotes" class="tform__input tform__textarea" rows="3" placeholder="Allergies, dietary requirements, packaging preferences…"></textarea>
+              </div>
+              <div class="tform__basket-summary" id="formBasketSummary">
+                <span class="tform__basket-empty"><i class="ri-shopping-basket-line"></i> No items selected yet</span>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg tform__submit" id="checkoutBtn" disabled>
+                <i class="ri-lock-line"></i> Proceed to Checkout
+              </button>
+              <p class="tform__note">Your order will be confirmed by phone within 5 minutes of submission.</p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Basket -->
+  <div class="basket-float" id="basketFloat" aria-hidden="true">
+    <div class="basket-float__panel" id="basketPanel">
+      <div class="basket-float__header">
+        <h4 class="basket-float__title"><i class="ri-shopping-basket-2-line"></i> Your Basket</h4>
+        <button class="basket-float__close" id="basketClose" aria-label="Close basket"><i class="ri-close-line"></i></button>
+      </div>
+      <div class="basket-float__items" id="basketItems">
+        <div class="basket-float__empty" id="basketEmpty">
+          <i class="ri-shopping-basket-line"></i>
+          <span>Your basket is empty</span>
+        </div>
+      </div>
+      <div class="basket-float__footer" id="basketFooter">
+        <div class="basket-float__discount-banner" id="basketDiscountBanner">
+          <i class="ri-coupon-line"></i>
+          <span id="basketDiscountText">Add <strong id="basketItemsNeeded">4</strong> items for 10% off</span>
+        </div>
+        <div class="basket-float__totals" id="basketTotals">
+          <div class="basket-float__total-row">
+            <span>Subtotal</span>
+            <span id="basketSubtotal">$0.00</span>
+          </div>
+          <div class="basket-float__total-row basket-float__total-row--discount" id="basketDiscountRow">
+            <span>10% Discount <span class="basket-float__tag">4+ items</span></span>
+            <span id="basketDiscountAmt">-$0.00</span>
+          </div>
+          <div class="basket-float__total-row basket-float__total-row--total">
+            <span>Total</span>
+            <span id="basketTotal">$0.00</span>
+          </div>
+        </div>
+        <a href="#takeaway" class="btn btn--primary basket-float__checkout" id="basketCheckoutBtn">
+          <i class="ri-arrow-right-line"></i> Proceed to Checkout
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Mobile Reservation Button -->
+  <a href="#reservations" class="floating-reserve" id="floatingReserve" aria-label="Reserve a table">
+    <i class="ri-calendar-check-line"></i>
+    <span>Reserve</span>
+  </a>
+
+  <!-- Basket Trigger Button -->
+  <button class="basket-trigger" id="basketTrigger" aria-label="Open basket">
+    <i class="ri-shopping-basket-2-line"></i>
+    <span class="basket-trigger__count" id="basketCount">0</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
